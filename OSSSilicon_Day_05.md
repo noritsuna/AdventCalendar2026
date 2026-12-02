@@ -1,0 +1,85 @@
+# [Advent Calendar 2026 オープンソース半導体](https://qiita.com/advent-calendar/2026/osssilicon)の5日目の記事
+
+## [2026年12月イベント「今年やってみたこと報告会」と「忘年会」の参加者募集](https://ishi-kai.org/information/seminar/2026/11/13/DecEvent_1219.html)
+宣伝です！  
+  
+
+みなさんに、今年やってみたことを報告していただくイベントとなります。  
+終了後、[忘年会](https://connpass.com/event/413140/)を予定しています。別申し込みとなっていますので、リンクから申し込みください。  
+[忘年会](https://connpass.com/event/413140/)は、そろそろ予約の関係で締め切ることになると思います。
+  
+# 日程
+## 日時
+* 2026年12月19日（土）13：00～17:50
+
+## 場所
+* リアル会場：WeWork 日比谷FORT TOWER
+    * 東京都港区西新橋一丁目1番1号 日比谷FORT TOWER 10F
+
+* YouTube Streaming
+    * [https://youtube.com/live/p5ZWagWD-yk?feature=share](https://youtube.com/live/p5ZWagWD-yk?feature=share)
+
+
+## 参加申し込み 
+* [https://connpass.com/event/413137/](https://connpass.com/event/413137/)  
+
+## 参加費
+* 無料
+
+
+## タイムテーブル
+- 13:00-13:30
+    - 講師：AIST Solutions 事業プロデューサ／一般社団法人OpenSUSI エバンジェリスト 髙橋 克己
+    - タイトル：設計体験の「場」をつくってみた ― 2026年、OpenSUSI-MPWのワークショップを運営側から振り返る
+    - 内容：2026年、東海理化のTR-1µmを使うOpenSUSI-MPWで、設計体験の場をいくつか企画・運営しました。イチケンさんの1bit-CPU回（8月）と、Opアンプ設計ワークショップ（9月）です。Opアンプ回には、高専・大学の学生、企業のエンジニア、メディアが参加しました。本発表では運営側の目線で、設計枠の確保とスポンサーとの組み方、使われなかった枠を別の回に回す工夫、参加者がつまずいた点と完走の状況を振り返ります。あわせて、「設計して終わり」にしない仕組みづくりについて、来年に向けた課題を共有します。
+- 13:30-14:00
+    - 講師：一般社団法人OpenSUSI 代表理事 岡村淳一
+    - タイトル：オープンソースＥＤＡ/ＰＤＫとＡＩエージェントの利活用法（Intel 4004編）
+    - 内容：11月18日に公開した note の内容に関して詳細に語ります。
+- 14:00-15:00
+    - 講師：圓山宗智
+    - タイトル：64ビットRISC-VコアをClaude Codeで完全自動設計してLinuxを動作させた話
+    - 内容：人間がRTLを1行も書かずにRISC-V RV64GCコア「mmRISC-2」（1-issue, in-order）をClaude Codeで完全自動設計してDebianを動作させることができました。生成AIがドキュメントを書き、RTLをコーディングし、機能検証し、Coremark性能を向上させ、タイミングを収束させていくまでの流れを追ってみたいと思います。さらに、4-issues, out-of-orderの「mmRISC-3」コア設計もClaude Codeで挑戦しており、その奮闘の様子もご紹介します。
+- 15:00-15:10 
+    - 休憩＆情報交換
+- 15:10-15:40 
+    - 講師：大野駿太郎（ShuntaroOHNO）
+    - タイトル：ソフトウェアで試作、実機で検証、そして専用回路へ！BIOとbio2rtlによる半導体開発
+    - 内容：独立したGPIO制御専用RISC-Vコア（BIO）を持つBaochipを使用し、自作半導体を動作設計する方法を紹介します。この方法では、チップの動作をソフトウェアとして記述して、エミュレータとbaochip実機で動作を検証し、講師が開発したbio2rtlを使ってGDS2にレイアウトしやすいスタセル回路図（sch）を生成します。
+- 15:40-16:10 
+    - 講師：岡崎英之介（ぺんぎん）
+    - タイトル：初めてのテープアウト with LLM
+    - 内容：今年のシャトルで載せられた「インバータ」、「[SRAM](https://github.com/ishi-kai/ISHI-KAI_Multiple_Projects_OpenMPW_OpenSUSI-TR10-1/tree/main/member_project/SRAM/PenguinEino)」、「[平衡3進数演算器](https://github.com/ishi-kai/ISHI-KAI_Multiple_Projects_OpenMPW_OpenSUSI-TR10-1/tree/main/member_project/balanced-ternary-logic/PenguinEino)」、「[VGAのISHI会ロゴ](https://github.com/ishi-kai/ISHI-KAI_Multiple_Projects_OpenMPW_OpenSUSI-TR10-1/tree/main/member_project/RGB121_VGA/PenguinEino)」の紹介、LLMをどう活用したかなどについて話します。
+- 16:10-16:40
+    - 講師：平野　皓士
+    - タイトル：AIとの開発で変わること、変わらないこと ～SAR ADCを作ってみて～
+    - 内容：AIを活用してSAR ADCを作ってみました。AIの得意・不得意や、開発環境の整備など、実際に取り組んで気づいたことを紹介します。AIとの開発でも、ドキュメント整備や情報共有など、これまでのチーム開発と共通することが意外と多くありました。そんな開発の試行錯誤についてお話しします。
+- 16:40-17:10
+    - 講師：前橋雄（Maehashi）
+    - タイトル：今年の活動報告と来年に向けた話
+    - 内容：自分の設計してみた話として、[BGR](https://github.com/ishi-kai/ISHI-KAI_Multiple_Projects_OpenMPW_OpenSUSI-TR10-1/tree/main/member_project/BGR/Maehashi)と[CMOS Image Sensor](https://github.com/ishi-kai/ISHI-KAI_Multiple_Projects_OpenMPW_OpenSUSI-TR10-1/tree/main/member_project/imager/YuMaehashi)を設計・テープアウトしてみたのでその紹介をします。また、夏に札幌で行われたインバータハンズオンで初めて講師をやってみた報告と、少し紹介・宣伝として記事執筆についての話と来年のOpen-SUSI Chipathonの話も。内容もりもりでお送りします。
+- 17:10-17:40
+    - 講師：小谷　豊
+    - タイトル：アナログ電子ブロックMosbiusでFMラジオチップを作る@IEEE Chipathon2026
+    - 内容：IEEE Chipathon2026に参加して、Mosbiusというアナログ電子ブロックに準拠した形でFMラジオの復調に使用できるPLLを設計しましたので、その紹介をします。 IEEE Chipathon2026の概要や、筆者が参加した、Mosbiusという、アナログ電子ブロックを設計する競技部門、実際に設計した、FMラジオの復調に使用できるPLLについて解説します。 また、関連して使用したGF180mcuDのPDKのTipsなども説明します。
+- 17:40-17:50
+    - 講師：今村謙之
+    - タイトル：AIでアナログ回路設計をした話と来年のISHI会のOpenMPW（半導体製造）チャンスの話
+    - 内容：今年のOpenSUSI-MPW向け（東海理化シャトル）に、アナログ系回路図をAIに任せて設計・レイアウトしてみた話（[LPF](https://github.com/ishi-kai/ISHI-KAI_Multiple_Projects_OpenMPW_OpenSUSI-TR10-1/tree/main/member_project/LPF/noritsuna), [MIXER](https://github.com/ishi-kai/ISHI-KAI_Multiple_Projects_OpenMPW_OpenSUSI-TR10-1/tree/main/member_project/MIXER/noritsuna)）をベースに来年は「今のPCB基板作成のように『半導体の知識はなくとも、作りたい基板が雑誌やネットの知識を集めることで作れる』という半導体開発が出来るようにするハンズオン」へ昇華していく話　と　来年は初心者向けのハンズオンはコラボレーション企画をメイン「したい」というお話と中級者になりたい人向けのグループワークのお話です。
+
+## 協力
+* [OpenSUSI](http://opensusi.org/) 様のご厚意によりリアル会場を提供していただきました。
+
+
+# 忘年会
+予約するときに使う人数把握のためです。  
+参加予定の方は、こちらへもお申し込みください。  
+
+- [予約用リンク](https://connpass.com/event/413140/)
+
+
+
+  
+もし、半導体設計・製造に興味のある方がいたら、 [ISHI-Kai Link](https://ishi-kai.org/)からいろいろと参加してもらいたい。  
+![ISHI-KaiGrandDesign](https://ishi-kai.org/raw/main/assets/images/ishikai_granddesign_fig.png)
+
