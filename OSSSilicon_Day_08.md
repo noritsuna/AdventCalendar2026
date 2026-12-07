@@ -13,6 +13,16 @@
 
 
 
+### 偶数個しかインバータがついてないリングオシレータ
+VCO（Voltage-Controlled Oscillator, 電圧制御発振器）の一種であるリングオシレータが載っています  
+ただし、回路としては、6個（偶数個）だけ載せて、最後の一つは受講者のインバータ回路に繋げることで、完成する回路となっています。  
+インバータ回路の利用法の一つを学ぶための回路となっています。リングオシレータの簡単な解説は「[電子と時間（クロック源）：電圧制御発振器 VCO](https://ishi-kai.org/assets/presentation/event/202605/3years_kotani.pdf)」をご覧ください。  
+
+- ![vco_layout](/images/vco_layout.png)
+- ![リングオシレータの動作イメージ](/images/vco_cir.png)
+
+
+
 ### いろいろなDUT
 
 空きスロット 32 個に、手描きのインバータ DUT を **32 個すべて違うレイアウトパターン**で入れたものが `workshop_inverter_variety.gds` です。  
