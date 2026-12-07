@@ -6,6 +6,7 @@
 ## 投稿したチップ
 最終的なアナログ回路部分のチップの構造です。  
 空き領域が出来たので、測定会で楽しめそうな特殊構造のインバータ回路やアート作品を載せています。  
+今回はピンが取り合いとなっているため、ピンを最小限の消費で楽しめるものを載せています。  
 
 - [フレーム付きチップ](https://github.com/ishi-kai/RISC-V-Day_2611_inverter_workshop/blob/main/GDS/chip_top.zip)
 - ![フレーム付きチップ イメージ図](https://github.com/ishi-kai/RISC-V-Day_2611_inverter_workshop/blob/main/images/chip_image.png)
@@ -24,7 +25,6 @@ VCO（Voltage-Controlled Oscillator, 電圧制御発振器）の一種である�
 
 
 ### いろいろなDUT
-
 空きスロット 32 個に、手描きのインバータ DUT を **32 個すべて違うレイアウトパターン**で入れたものが `workshop_inverter_variety.gds` です。  
 
 - トランジスタのモデル・W・L は `https://github.com/ishi-kai/RISC-V-Day_2611_inverter_workshop/blob/main/docs/dut_params.csv` のとおりです（フィンガー分割したものは合計 W が CSV の値）。
