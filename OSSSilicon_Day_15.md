@@ -29,3 +29,9 @@
 - ![ODT チップ](/images/bonding_02.jpg)
 - ![ODT チップ](/images/bonding_03.jpg)
 
+
+
+### おまけ
+[東京都立産業技術研究センター](https://www.iri-tokyo.jp/)などで[ボンディングするマシンを1時間数百円で時間貸し](https://www.iri-tokyo.jp/service/search/ele-h22-bollwaiyabonda/)していますので、腕に自信がある方はこちらの手法も可能です。  
+[ISHI会でも以前に挑戦しました](https://github.com/ishi-kai/ISHI-KAI_Multiple_Projects_OpenMPW_TR10-1#%E3%83%9C%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0)が、なかなか、悪戦苦闘して連続成功は5ピンくらいまでが限界であったので、今回は素直に外注しました。  
+
